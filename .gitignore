@@ -1,0 +1,87 @@
+# ==========================================
+# Terraform
+# ==========================================
+
+# Terraform working directory
+.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+terraform.tfstate
+terraform.tfstate.*
+.terraform.lock.hcl
+
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+*.pem
+
+# Terraform crash logs
+crash.log
+crash.*.log
+
+# Terraform plan files
+*.tfplan
+*.plan
+
+# Terraform override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+
+# ==========================================
+# Terraform CLI configuration
+# ==========================================
+
+.terraformrc
+terraform.rc
+
+
+# ==========================================
+# Secrets / Credentials
+# ==========================================
+
+# AWS credentials
+.aws/
+aws_credentials
+credentials
+
+# Environment files
+.env
+.env.*
+
+# Private keys
+*.pem
+*.key
+*.p12
+*.pfx
+
+# SSH keys
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+
+
+# ==========================================
+# OS / Editor files
+# ==========================================
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/
+
+# IntelliJ / JetBrains
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
