@@ -85,3 +85,10 @@ Desktop.ini
 *.temp
 *.swp
 *.swo
+
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.pem
+.env
